@@ -2,7 +2,7 @@
 <!-- IMPORTANT: replace "studioaarohi.example" with your real domain (README, Part 6) -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://studioaarohi.example/</loc>
+    <loc>https://studioaarohi.pages.dev/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
