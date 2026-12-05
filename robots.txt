@@ -1,0 +1,9 @@
+# robots.txt — Studio Aarohi Interiors
+# IMPORTANT: replace "studioaarohi.example" with your real domain
+# (README, Part 6 shows you exactly how).
+
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+Sitemap: https://studioaarohi.example/sitemap.xml

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Keep this page OUT of search engines -->
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Admin Console — Studio Aarohi</title>
+  <meta name="theme-color" content="#0b0e14">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="admin-body">
+  <div class="bg-scene" aria-hidden="true"></div>
+  <div class="bg-orb one" aria-hidden="true"></div>
+
+  <!-- ================= LOGIN VIEW ================= -->
+  <div class="login-wrap" id="view-login">
+    <div class="login-card glass">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <h1>Studio Aarohi</h1>
+      <p class="sub">Admin Console · sign in to manage bookings</p>
+      <form id="login-form" novalidate>
+        <div class="field">
+          <label for="login-user">Username</label>
+          <input type="text" id="login-user" autocomplete="username" placeholder="admin" required>
+        </div>
+        <div class="field">
+          <label for="login-pass">Password</label>
+          <input type="password" id="login-pass" autocomplete="current-password" placeholder="••••••••" required>
+        </div>
+        <button type="submit" class="btn btn-gold btn-block" id="login-btn">Sign In</button>
+        <div class="login-error" id="login-error" role="alert">Incorrect username or password.</div>
+      </form>
+      <p class="form-note"><a href="index.html">← Back to website</a></p>
+    </div>
+  </div>
+
+  <!-- ================= DASHBOARD VIEW ================= -->
+  <div class="admin-shell" id="view-dashboard" style="display:none;">
+    <div class="admin-topbar glass">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>Studio Aarohi<small>Booking Admin</small></span>
+      </a>
+      <div class="actions">
+        <button class="btn btn-glass" id="btn-refresh" type="button">⟳ Refresh</button>
+        <button class="btn btn-glass" id="btn-export" type="button">⬇ Export CSV</button>
+        <button class="btn btn-gold" id="btn-logout" type="button">Log out</button>
+      </div>
+    </div>
+
+    <div class="setup-banner" id="setup-banner">
+      ⚠ <strong>Backend not connected yet.</strong> The Google Apps Script URL is still a placeholder.
+      Open <code>js/config.js</code> and paste your Web App URL (README, Part 3–4).
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card glass gold"><div class="k">Total bookings</div><div class="v" id="stat-total">–</div></div>
+      <div class="stat-card glass"><div class="k">Pending</div><div class="v" id="stat-pending">–</div></div>
+      <div class="stat-card glass green"><div class="k">Confirmed</div><div class="v" id="stat-confirmed">–</div></div>
+      <div class="stat-card glass red"><div class="k">Declined</div><div class="v" id="stat-declined">–</div></div>
+    </div>
+
+    <div class="table-card glass">
+      <div class="table-toolbar">
+        <input type="search" id="search" placeholder="Search name, email, phone or ID…" aria-label="Search bookings">
+        <div class="right">
+          <span class="muted" id="last-updated"></span>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table class="bookings">
+          <thead>
+            <tr>
+              <th>Received</th>
+              <th>Client</th>
+              <th>Project</th>
+              <th>Budget</th>
+              <th>Preferred date</th>
+              <th>Message</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="bookings-body">
+            <tr class="loading-row"><td colspan="8"><span class="spinner" aria-label="Loading"></span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
