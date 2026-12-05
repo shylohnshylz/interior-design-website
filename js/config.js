@@ -22,7 +22,7 @@ const SITE_CONFIG = {
 
   // ---- Contact details shown on the site ----
   BUSINESS_NAME: "Studio Aarohi",
-  CONTACT_EMAIL: "hello@studioaarohi.example",
+  CONTACT_EMAIL: "shylohnshylz@gmail.com",
   CONTACT_PHONE: "+91 98765 43210",
   CONTACT_ADDRESS: "No. 12, 2nd Street, Anna Nagar, Chennai, Tamil Nadu 600040"
 };
