@@ -11,10 +11,10 @@
 
 const SITE_CONFIG = {
   // ---- Backend (Google Apps Script Web App URL) ----
-  GAS_WEB_APP_URL: "PASTE_YOUR_GOOGLE_APPS_SCRIPT_URL_HERE",
+  GAS_WEB_APP_URL: "https://script.google.com/macros/s/AKfycbxu4Db_Yjw3xvwBBmMzwCxy41Lohd7hP9AR9I3uVxxBkJccE38EnXMQ9CWFRoBrobO-Rg/exec",
 
   // ---- Shared secret (must match SHARED_SECRET in Code.gs) ----
-  API_SECRET: "change-this-secret-2026",
+  API_SECRET: "shylzsshylohn",
 
   // ---- Admin console login (change me!) ----
   ADMIN_USERNAME: "admin",
