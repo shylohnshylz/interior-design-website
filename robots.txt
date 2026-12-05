@@ -6,4 +6,4 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 
-Sitemap: https://studioaarohi.example/sitemap.xml
+Sitemap: https://studioaarohi.pages.dev//sitemap.xml
